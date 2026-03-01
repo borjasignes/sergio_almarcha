@@ -1,0 +1,279 @@
+/* S T Y L E S */
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav.fixed,
+.prj-list,
+.cli-list,
+.cli-list-btm,
+.publ-list,
+.cnt-list {
+    color: var(--white) !important;
+    mix-blend-mode: difference;
+}
+
+.reader {
+    mix-blend-mode: difference;
+}
+
+nav.fixed a {
+    color: inherit !important;
+    text-decoration: none;
+}
+
+/* - - FONT STYLES - - */
+
+body {
+    font-family: var(--body-font);
+    font-size: var(--bf-base);
+    color: var(--black);
+    background-color: var(--white);
+}
+
+.small {
+    vertical-align: super;
+    font-size: 0.4rem;
+}
+
+.fixed {
+    position: fixed;
+}
+
+/* - - MARGIN PAGE & SEPARATIONS - - */
+
+.wrap {
+    width: 100vw;
+    padding-left: calc(40/1440*100vw);
+    padding-right: calc(40/1440*100vw);
+}
+
+.pddg-top {
+    padding-top: 0;
+    top: calc(40/900*100vh);
+}
+
+/* - - SUBRAYADO - - */
+
+.underline {
+    text-decoration: none;
+    padding-bottom: 4px;
+    background-image: linear-gradient(var(--white), var(--white));
+    background-position: 0% 100%;
+
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+
+    transition: background-size 0.3s ease-in-out;
+
+    &:hover {
+        background-size: 100% 1px;
+    }
+}
+
+/* - - BARRA CARGA - - */
+
+.reader {
+    position: fixed;
+    width: 100%;
+    height: 8px;
+    background-color: var(--black);
+    z-index: 50;
+
+    .color-filled {
+        background-color: var(--white);
+        height: 100%;
+        width: 0%;
+    }
+}
+
+/* - - NAVBAR - - */
+
+.text-mask {
+    overflow: hidden;
+
+    a {
+        display: block;
+        will-change: transform;
+    }
+}
+
+.scd-nav {
+    display: block;
+    will-change: transform;
+}
+
+nav.fixed {
+    z-index: 40;
+}
+
+.navbar {
+    position: fixed;
+    top: 50vh;
+    left: 0;
+    width: 100vw;
+    height: 0;
+
+    li {
+        position: absolute;
+        top: 0;
+
+        .scd-nav::before {
+            content: "[ ";
+        }
+
+        .scd-nav::after {
+            content: " ]";
+        }
+    }
+
+
+    li:first-child {
+        left: 2.77vw;
+    }
+
+    li:nth-child(2) {
+        left: 21.5vw;
+    }
+
+    li:nth-child(3) {
+        left: 46.7vw;
+    }
+
+    li:nth-child(4) {
+        left: 62.25vw;
+    }
+
+    li:nth-child(5) {
+        left: 78.8vw;
+    }
+
+    li:last-child {
+        left: 93.54vw;
+    }
+
+}
+
+
+
+/* - - PROJECTS - - */
+
+.prj-list {
+    position: fixed;
+    width: auto;
+    left: 21.5vw;
+
+    li {
+        margin-bottom: 0.25rem;
+    }
+}
+
+.prj-img {
+    width: 100vw;
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+    gap: 0.88rem;
+
+    z-index: 10;
+
+    /*14.84rem es la 1/2 de la altura de la imagen*/
+    padding-top: calc(50vh - 14.84rem);
+    padding-bottom: 25vh;
+
+
+    .prj {
+        width: 24.375rem;
+        aspect-ratio: 78/95;
+
+        position: relative;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+    }
+
+}
+
+
+/* - - CLIENTS - - */
+
+.cli-list {
+    position: fixed;
+    width: auto;
+    left: 46.7vw;
+
+    ul li {
+        margin-bottom: 0.25rem;
+    }
+}
+
+.cli-list-btm {
+    padding-top: 0;
+    position: fixed;
+    top: 55vh;
+    left: 46.7vw;
+
+    ul li {
+        margin-bottom: 0.25rem;
+    }
+}
+
+
+
+/* - - PUBLICATIONS - - */
+
+.publ-list {
+    position: fixed;
+    padding-top: 0;
+    width: 100vw;
+    left: 62.25vw;
+
+    li {
+        margin-bottom: 0.25rem;
+    }
+}
+
+.full-img {
+    width: 100vw;
+    height: 100vh;
+    max-width: none;
+
+    object-fit: cover;
+
+}
+
+
+/* - - CONTACT - - */
+
+
+.cnt-list {
+    position: fixed;
+    padding-top: 0;
+    width: auto;
+    left: 78.8vw;
+
+    color: var(--white) !important;
+    mix-blend-mode: difference;
+
+    li {
+        margin-bottom: 0.25rem;
+    }
+
+    a {
+        color: var(--white) !important;
+        display: inline-block;
+    }
+}
+
+.sect-contact {
+    position: relative;
+    min-height: 100vh;
+    background-color: var(--white);
+}

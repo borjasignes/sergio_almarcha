@@ -1,0 +1,37 @@
+/* M A I N   S T Y L E S */
+
+/* - - RESET - - */
+@import url(../css/reset.css);
+
+/* - - FONTS - - */
+
+@font-face {
+    font-family: "Neue Montreal";
+    src: url("../fonts/NeueMontreal.woff2") format("woff2");
+    font-style: normal;
+    font-display: swap;
+}
+
+/* - - VAR - - */
+:root {
+    --body-font: "Neue Montreal", arial, Helvetica, sans-serif;
+
+    /* Body-font */
+    --bf-base: 0.6875rem;
+
+    /* Colors */
+    --black: #000000;
+    --grey: #5E5E5E;
+    --white: #FFFFFF;
+}
+
+/* - - T Y P E  R E N D E R - - */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+    background-color: var(--grey);
+    color: var(--white);
+}
